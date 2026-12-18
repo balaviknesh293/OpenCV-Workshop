@@ -1,6 +1,6 @@
 # OpenCV Workshop — Bala Viknesh (`balaviknesh`)
 
-Author: **Bala Viknesh** ([GitHub @balaviknesh](https://github.com/balaviknesh))  
+Author: **Bala Viknesh** ([GitHub @balaviknesh293](https://github.com/balaviknesh293) · `balaviknesh`)  
 Workshop Date: 18 December 2026
 
 Hands-on OpenCV and Computer Vision workshop exercises covering image I/O, color spaces, color masking, contour bounding boxes, webcam capture, hand finger counting with MediaPipe, and a face-detection attendance registration demo.
