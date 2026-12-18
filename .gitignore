@@ -1,0 +1,12 @@
+# Python virtual environments
+.attendance-env/
+.venv-fingers/
+**/.venv*/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local captures and attendance CSV data
+captured_images/
+OpenCV_Attendance_Registration/students.csv
+OpenCV_Attendance_Registration/attendance_*.csv

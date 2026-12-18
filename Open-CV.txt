@@ -1,0 +1,7 @@
+	Start with a live demo:	Move a blue object in front of the webcam and show the box following it. Ask, “If I swap the blue pen for a blue bottle, will the box still appear?” Let students predict, then test it.
+         **Open an image in Python:**Load the sample photo with cv2.imread(), display it, and convert it to grayscale. Zoom in to explain pixels and compare the colour and grayscale images.
+	Find one colour in a photo:	Convert the photo to HSV, where hue represents the colour. Give students a starting blue range and use cv2.inRange() to create a mask. Students adjust the range and see which pixels turn white.
+	Switch from photo to webcam:	Run the starter webcam loop. Apply the same colour mask to each frame and show the camera view beside the mask. Move the object and watch the white region move with it.
+	Build the live detector:	Use cv2.findContours() to locate regions in the mask. Select the largest region above a minimum size and draw a bounding box around it. Remove the object and check that the box disappears.
+	Task:
+              Attendance Marking(Face registration & attendence marking)
